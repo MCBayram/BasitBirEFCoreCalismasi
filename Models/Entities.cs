@@ -1,0 +1,11 @@
+﻿using System;
+namespace LogisticsApp.Models.Entities;
+
+public enum ShipmentStatus
+{
+    Created = 1,     
+    InTransit = 2,   
+    Delivered = 3,   
+    Cancelled = 4    
+}
+

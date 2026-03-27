@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "LogisticsApp.Controllers.ShipmentController",
+    "Method": "GetAll",
+    "RelativePath": "api/Shipment",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LogisticsApp.Controllers.ShipmentController",
+    "Method": "Create",
+    "RelativePath": "api/Shipment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "shipment",
+        "Type": "Shipment",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LogisticsApp.Controllers.ShipmentController",
+    "Method": "GetHeavy",
+    "RelativePath": "api/Shipment/heavy/{minWeight}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "minWeight",
+        "Type": "System.Double",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LogisticsApp.Controllers.ShipmentController",
+    "Method": "GetByStatus",
+    "RelativePath": "api/Shipment/status/{status}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "LogisticsApp.Models.Entities.ShipmentStatus",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

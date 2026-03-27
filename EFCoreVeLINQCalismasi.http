@@ -1,0 +1,6 @@
+@EFCoreVeLINQCalismasi_HostAddress = http://localhost:5268
+
+GET {{EFCoreVeLINQCalismasi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
